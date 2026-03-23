@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="LLMSettingsState">
+    <option name="currentLLMPlatformName" value="Google AI" />
+    <option name="geminiModel" value="gemini-2.5-flash" />
+    <option name="geminiToken" value="[redacted]" />
+    <option name="junitVersion" value="&quot;JUnit4&quot;" />
+  </component>
+</project>
